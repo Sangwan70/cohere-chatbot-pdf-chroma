@@ -51,7 +51,7 @@ export const run = async () => {
 
     /* Create embeddings */
     const embeddings = new CohereEmbeddings({
-      model: 'embed-english-v3.0',
+      model: 'embed-v4.0',
       apiKey: COHERE_API_KEY, // In Node.js defaults to process.env.COHERE_API_KEY
       batchSize: 48, // Default value if omitted is 48. Max value is 96
     });
