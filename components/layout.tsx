@@ -11,7 +11,7 @@ export default function Layout({ children }: LayoutProps) {
             <a href="#" className="hover:text-slate-600 cursor-pointer">
               Home
             </a>&nbsp; &nbsp;
-            <a href="https://www.skillpedia.ai" className="hover:text-slate-600 cursor-pointer">
+            <a href="https://theagenticai.io" className="hover:text-slate-600 cursor-pointer">
               SkillPediaAI
             </a>
           </nav>
